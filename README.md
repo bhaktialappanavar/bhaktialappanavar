@@ -1,45 +1,87 @@
 
-<!-- ========== HEADER ========== -->
+<!-- ================= HEADER ================= -->
 
-<h1 align="center">Hey there! 👋 I'm Bhakti Alappanavar</h1>
+<div align="center">
 
-<h3 align="center">
-  Python Full Stack Developer | AI Enthusiast | 2026 Graduate
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,50:123C78,100:7137B8&height=210&section=header&text=Bhakti%20Alappanavar&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descSize=16&descAlignY=59" width="100%"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Django+Developer;Building+Web+Applications;Exploring+AI+and+GenAI;Always+Learning+and+Growing" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Bhakti+%F0%9F%91%8B;Python+Full+Stack+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Reality" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+<br/><br/>
+
+<a href="https://github.com/bhaktialappanavar">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/bhakti-alappanavar/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:bhaktialappanavar799@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-<!-- ========== ABOUT ME ========== -->
+<!-- ================= ABOUT ME ================= -->
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science & Engineering Graduate (2026)
-- 💻 Interested in Python Full Stack Development
-- 🌱 Currently exploring Django, Flask, JavaScript and AI
-- 🤖 Passionate about building AI-powered applications
-- 🚀 Enjoy solving problems and developing real-world projects
-- 🎯 Aspiring Software Developer
+<img align="right" alt="Coding" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+Hey! I'm **Bhakti**, a Computer Science & Engineering graduate passionate about software development and building practical applications.
+
+- 🎓 BE in Computer Science & Engineering (2026).
+- 💻 Interested in Python Full Stack Development.
+- 🌱 Exploring Django, JavaScript and Machine Learning.
+- 🤖 Interested in AI-powered applications.
+- 🏆 Participated in multiple hackathons and coding events.
+- 🚀 Always excited to learn, build and improve.
+
+<br clear="right"/>
 
 ---
 
-<!-- ========== TECH STACK ========== -->
+<!-- ================= TECH STACK ================= -->
 
-## 🛠️ Tech Stack & Tools
+## 💻 Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,django,flask,mysql,mongodb,git,github,vscode,postman&perline=7" />
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js&theme=dark"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
+</p>
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
+</p>
+
+### Backend & Frameworks
+
+<p>
+<img src="https://skillicons.dev/icons?i=django&theme=dark"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+</p>
+
+### Machine Learning & Visualization
+
+<p>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3.js&logoColor=white"/>
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
 </p>
 
 ---
 
+<!-- ================= PROJECTS ================= -->
 
 ## 🚀 Featured Projects
 
@@ -47,110 +89,129 @@
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">📊 GitHub Analytics Dashboard</h3>
+<h3>📊 GitHub Analytics Dashboard</h3>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3.js&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3.js&logoColor=white"/>
 
-A full-stack application that analyzes public GitHub repositories and visualizes contributor activity and development trends.
+A full-stack application that analyzes public GitHub repositories and visualizes development activity.
 
 **Key Features**
+
 - Analyzes up to 2,000 commits.
 - Tracks contributor activity and commit history.
 - Visualizes code additions and deletions.
 - Interactive D3.js charts and contributor filters.
-- REST API integration using Django and GitPython.
+- Repository statistics and activity trends.
 
-**Technologies:** Python, Django, D3.js, GitPython, REST API, JavaScript
+**Technologies:** Python, Django, D3.js, GitPython, REST API, JavaScript.
 
-<p align="center">
-  <a href="YOUR_GITHUB_REPOSITORY_LINK">
-    <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+<br/>
+
+<a href="YOUR_GITHUB_ANALYTICS_REPOSITORY_LINK">
+<img src="https://img.shields.io/badge/View%20Project-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3 align="center">📧 Spam Email Classification System</h3>
+<h3>📧 Spam Email Classification System</h3>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 
-A machine learning application that classifies emails as spam or ham using TF-IDF and Logistic Regression.
+A machine learning application that automatically classifies emails as spam or legitimate messages.
 
 **Key Features**
+
 - Trained on 26,859 labeled emails.
-- Evaluated on a separate cleaned Enron dataset of 5,982 emails.
-- Achieved 98.68% accuracy.
-- Interactive email prediction using Streamlit.
+- TF-IDF feature extraction.
+- Logistic Regression classification.
+- 98.68% accuracy on a separate cleaned Enron evaluation dataset.
+- Interactive email prediction.
 - Batch MBOX processing and CSV export.
 
-**Technologies:** Python, Scikit-learn, TF-IDF, Logistic Regression, Streamlit
+**Technologies:** Python, Scikit-learn, TF-IDF, Logistic Regression, Streamlit.
 
-<p align="center">
-  <a href="YOUR_GITHUB_REPOSITORY_LINK">
-    <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+<br/>
+
+<a href="YOUR_SPAM_EMAIL_REPOSITORY_LINK">
+<img src="https://img.shields.io/badge/View%20Project-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 </table>
 
+---
+
+<!-- ================= TRAINING ================= -->
+
+## 📚 Training
+
+**Python Full Stack Training – DHEE Coding Lab**
+
+- Python and Django fundamentals.
+- HTML, CSS and JavaScript.
+- SQL and database concepts.
+- REST API development and integration.
 
 ---
 
-<!-- ========== GITHUB STATISTICS ========== -->
+<!-- ================= ACHIEVEMENTS ================= -->
 
-## 📊 GitHub Statistics
+## 🏆 Achievements
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
+- 🥇 **1st Place** – AITM Ideathon 2025, Idea Pitching & Presentation.
+- 🥈 **2nd Place** – TCE Hackfinity 2025, Web Development.
+- 🌟 **Top 10 out of 52 teams** – CodeVault 2025, 24-hour hackathon.
+- 💻 **Top 30,000** – Naukri Young Turks, Round 2.
+- 🚀 Participated in 6 hackathons.
 
 ---
 
-<!-- ========== ACTIVITY GRAPH ========== -->
+<!-- ================= GITHUB STATS ================= -->
 
-## 📈 Contribution Activity
+## 📈 GitHub Overview
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" />
-</p>
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhaktialappanavar&theme=github_dark"/>
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhaktialappanavar&theme=github_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bhaktialappanavar&theme=github_dark"/>
+
+</div>
 
 ---
 
-<!-- ========== CONNECT ========== -->
+<!-- ================= CONNECT ================= -->
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/bhakti-alappanavar/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+<div align="center">
 
-  <a href="mailto:bhaktialappanavar799@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+I'm always interested in connecting with developers, exploring opportunities and collaborating on interesting projects.
 
-<p align="center">
-  <b>✨ Thanks for visiting my profile! Let's build something amazing together.</b>
-</p>
+<a href="https://www.linkedin.com/in/bhakti-alappanavar/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<p align="center">
-  <i>Keep Learning. Keep Building. Keep Growing. 🚀</i>
-</p>
+<a href="mailto:bhaktialappanavar799@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7137B8,50:123C78,100:090E1A&height=110&section=footer"/>
+
+**Thanks for visiting my profile! 💙**
+
+*Code • Create • Innovate • Repeat*
+
+</div>
