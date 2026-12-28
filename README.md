@@ -2,8 +2,6 @@
 
 <div align="center">
 
-### Python Full Stack Developer | AI Enthusiast
-
 **BE Computer Science & Engineering Graduate | 2026**
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Bhakti+%F0%9F%91%8B;Python+Full+Stack+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
