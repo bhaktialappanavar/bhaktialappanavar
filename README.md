@@ -94,7 +94,7 @@ A full-stack application that analyzes public GitHub repositories and visualizes
 
 <br/>
 
-<a href="YOUR_GITHUB_ANALYTICS_REPOSITORY_LINK">
+<a href="https://github-visualization.onrender.com/">
 <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -126,7 +126,7 @@ A machine learning application that automatically classifies emails as spam or l
 
 <br/>
 
-<a href="YOUR_SPAM_EMAIL_REPOSITORY_LINK">
+<a href="https://spam-email-classifier-demo.streamlit.app/">
 <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
