@@ -135,6 +135,7 @@ Technologies: Python, TensorFlow, Keras, NumPy, Matplotlib, Pillow, Tkinter.
 </td>
 </tr>
 </table>
+
 ---
 
 ## 📚 Training
