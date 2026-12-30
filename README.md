@@ -130,6 +130,32 @@ A machine learning application that automatically classifies emails as spam or l
 <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+### 🖼️ Image Classification using CNN
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tkinter-306998?style=flat-square&logo=python&logoColor=white"/>
+</p>
+
+A deep learning application that classifies images into 10 categories using a Convolutional Neural Network (CNN) trained on the CIFAR-10 dataset.
+
+**Key Features**
+
+- Trained on 50,000 CIFAR-10 images and evaluated on 10,000 test images.
+- CNN architecture with convolutional, pooling, and dropout layers.
+- Achieved 65.16% test accuracy.
+- Tkinter-based interface for image upload and prediction.
+
+**Technologies:** Python, TensorFlow, Keras, NumPy, Matplotlib, Pillow, Tkinter.
+
+<br/>
+
+<a href="https://github.com/bhaktialappanavar/Image-Classification-Using-CNN">
+<img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </td>
 </tr>
 </table>
