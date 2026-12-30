@@ -74,23 +74,13 @@ I'm **Bhakti**, a Computer Science & Engineering graduate passionate about softw
 
 📊 GitHub Analytics Dashboard
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3.js&logoColor=white"/>
-</p>
+<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/> <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3.js&logoColor=white"/> </p>
 
 A full-stack application that analyzes public GitHub repositories and visualizes development activity.
 
 Key Features
 
-Analyzes up to 2,000 commits.
-
-Tracks contributor activity and commit history.
-
-Visualizes code additions and deletions.
-
-Interactive charts, contributor filters and repository statistics.
+<ul> <li>Analyzes up to 2,000 commits.</li> <li>Tracks contributor activity and commit history.</li> <li>Visualizes code additions and deletions.</li> <li>Interactive charts, contributor filters and repository statistics.</li> </ul>
 
 Technologies: Python, Django, D3.js, GitPython, REST API, JavaScript.
 
@@ -102,25 +92,13 @@ Technologies: Python, Django, D3.js, GitPython, REST API, JavaScript.
 
 📧 Spam Email Classification System
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-</p>
+<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/> </p>
 
 A machine learning application that automatically classifies emails as spam or legitimate messages.
 
 Key Features
 
-Trained on 26,859 labeled emails.
-
-Uses TF-IDF and Logistic Regression for classification.
-
-Achieved 98.68% accuracy during evaluation.
-
-Evaluated on a separate cleaned Enron email dataset.
-
-Supports email prediction, batch MBOX processing and CSV export.
+<ul> <li>Trained on 26,859 labeled emails.</li> <li>Uses TF-IDF and Logistic Regression for classification.</li> <li>Achieved 98.68% accuracy during evaluation.</li> <li>Evaluated using a separate cleaned Enron email dataset.</li> <li>Supports email prediction, batch MBOX processing and CSV export.</li> </ul>
 
 Technologies: Python, Scikit-learn, TF-IDF, Logistic Regression, Streamlit.
 
@@ -138,24 +116,13 @@ Technologies: Python, Scikit-learn, TF-IDF, Logistic Regression, Streamlit.
 
 🖼️ Image Classification using CNN
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tkinter-306998?style=flat-square&logo=python&logoColor=white"/>
-</p>
+<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/> <img src="https://img.shields.io/badge/Tkinter-306998?style=flat-square&logo=python&logoColor=white"/> </p>
 
 A deep learning application that classifies images into 10 categories using a Convolutional Neural Network (CNN) trained on the CIFAR-10 dataset.
 
 Key Features
 
-Trained on 50,000 images and evaluated on 10,000 test images.
-
-Uses CNN layers with convolution, pooling and dropout.
-
-Achieved 65.16% test accuracy.
-
-Tkinter interface for image upload and prediction.
+<ul> <li>Trained on 50,000 CIFAR-10 images and evaluated on 10,000 test images.</li> <li>Uses convolutional, pooling and dropout layers.</li> <li>Achieved 65.16% test accuracy.</li> <li>Tkinter interface for image upload and prediction.</li> </ul>
 
 Technologies: Python, TensorFlow, Keras, NumPy, Matplotlib, Pillow, Tkinter.
 
@@ -163,10 +130,11 @@ Technologies: Python, TensorFlow, Keras, NumPy, Matplotlib, Pillow, Tkinter.
 
 <a href="https://github.com/bhaktialappanavar/Image-Classification-Using-CNN"> <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/> </a>
 
-</td> <td width="50%" valign="top">
-
-</td> </tr> </table>
-
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
+</table>
 ---
 
 ## 📚 Training
