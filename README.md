@@ -72,7 +72,7 @@ I'm **Bhakti**, a Computer Science & Engineering graduate passionate about softw
 <tr>
 <td width="50%" valign="top">
 
-### 📊 GitHub Analytics Dashboard
+📊 GitHub Analytics Dashboard
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -82,27 +82,25 @@ I'm **Bhakti**, a Computer Science & Engineering graduate passionate about softw
 
 A full-stack application that analyzes public GitHub repositories and visualizes development activity.
 
-**Key Features**
+Key Features
 
-- Analyzes up to 2,000 commits.
-- Tracks contributor activity and commit history.
-- Visualizes code additions and deletions.
-- Interactive D3.js charts and contributor filters.
-- Repository statistics and activity trends.
+Analyzes up to 2,000 commits.
 
-**Technologies:** Python, Django, D3.js, GitPython, REST API, JavaScript.
+Tracks contributor activity and commit history.
+
+Visualizes code additions and deletions.
+
+Interactive charts, contributor filters and repository statistics.
+
+Technologies: Python, Django, D3.js, GitPython, REST API, JavaScript.
 
 <br/>
 
-<a href="https://github-visualization.onrender.com/">
-<img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github-visualization.onrender.com/"> <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/> </a>
 
-</td>
+</td> <td width="50%" valign="top">
 
-<td width="50%" valign="top">
-
-### 📧 Spam Email Classification System
+📧 Spam Email Classification System
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -112,17 +110,19 @@ A full-stack application that analyzes public GitHub repositories and visualizes
 
 A machine learning application that automatically classifies emails as spam or legitimate messages.
 
-**Key Features**
+Key Features
 
-- Trained on 26,859 labeled emails.
-- Uses TF-IDF for feature extraction.
-- Logistic Regression classification model.
-- Achieved 98.68% accuracy during evaluation.
-- Evaluated using a separate cleaned Enron email dataset.
-- Streamlit interface for email prediction.
-- Batch MBOX processing and CSV export.
+Trained on 26,859 labeled emails.
 
-**Technologies:** Python, Scikit-learn, TF-IDF, Logistic Regression, Streamlit.
+Uses TF-IDF and Logistic Regression for classification.
+
+Achieved 98.68% accuracy during evaluation.
+
+Evaluated on a separate cleaned Enron email dataset.
+
+Supports email prediction, batch MBOX processing and CSV export.
+
+Technologies: Python, Scikit-learn, TF-IDF, Logistic Regression, Streamlit.
 
 <br/>
 
@@ -130,7 +130,13 @@ A machine learning application that automatically classifies emails as spam or l
 <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-### 🖼️ Image Classification using CNN
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+🖼️ Image Classification using CNN
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
@@ -141,24 +147,25 @@ A machine learning application that automatically classifies emails as spam or l
 
 A deep learning application that classifies images into 10 categories using a Convolutional Neural Network (CNN) trained on the CIFAR-10 dataset.
 
-**Key Features**
+Key Features
 
-- Trained on 50,000 CIFAR-10 images and evaluated on 10,000 test images.
-- CNN architecture with convolutional, pooling, and dropout layers.
-- Achieved 65.16% test accuracy.
-- Tkinter-based interface for image upload and prediction.
+Trained on 50,000 images and evaluated on 10,000 test images.
 
-**Technologies:** Python, TensorFlow, Keras, NumPy, Matplotlib, Pillow, Tkinter.
+Uses CNN layers with convolution, pooling and dropout.
+
+Achieved 65.16% test accuracy.
+
+Tkinter interface for image upload and prediction.
+
+Technologies: Python, TensorFlow, Keras, NumPy, Matplotlib, Pillow, Tkinter.
 
 <br/>
 
-<a href="https://github.com/bhaktialappanavar/Image-Classification-Using-CNN">
-<img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/bhaktialappanavar/Image-Classification-Using-CNN"> <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white"/> </a>
 
-</td>
-</tr>
-</table>
+</td> <td width="50%" valign="top">
+
+</td> </tr> </table>
 
 ---
 
